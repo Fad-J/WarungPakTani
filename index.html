@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Pak Tani - Since 1978</title>
+
+    <!-- Google Fonts: Playfair Display (Heritage/Aesthetic) & Quicksand (Modern/Friendly) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <img src="logo-placeholder.png" alt="Warung Pak Tani" class="loading-logo">
+            <div class="loading-bar">
+                <div class="loading-bar-fill"></div>
+            </div>
+            <p class="loading-text">Menyeduh kopi...</p>
+        </div>
+    </div>
+
+    <!-- Top Video Banner -->
+    <div class="top-video-banner">
+        <video autoplay loop muted playsinline>
+            <source src="video-atas-navbar.mp4" type="video/mp4">
+            Browser Anda tidak mendukung tag video.
+        </video>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo-placeholder.png" alt="Warung Pak Tani Logo" class="logo-img">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#story">Cerita Kami</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+        <div class="menu-toggle">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="since-badge">EST. 1978</span>
+            <img src="logo-placeholder.png" alt="Warung Pak Tani" class="hero-logo">
+            <p>Kopi Asli, Rasa Tradisi.</p>
+            <a href="#menu" class="cta-button">Lihat Menu</a>
+        </div>
+        <!-- Scroll Indicator -->
+        <a href="#menu" class="scroll-indicator">
+            <span>Scroll</span>
+            ▼
+        </a>
+    </header>
+
+    <!-- Counter Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <span class="stat-number" data-target="46">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Tahun Menemani</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Generasi Peracik Kopi</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="1978">0</span>
+                <span class="stat-label">Berdiri Sejak</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider: Stats → Menu -->
+    <div class="section-divider" style="background: var(--color-bg);">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path fill="#1a1410" d="M0,40 C360,80 720,0 1440,40 L1440,80 L0,80 Z"></path>
+        </svg>
+    </div>
+
+    <!-- Main Content Placeholder -->
+    <main>
+        <section id="menu" class="section">
+            <div class="container">
+                <h2>MENU</h2>
+                <!-- Menu Layout: Two Columns (Minuman & Makanan) -->
+                <div class="menu-categories">
+
+                    <!-- Kolom Minuman -->
+                    <div class="menu-category">
+                        <h3 class="category-title">MINUMAN</h3>
+                        <ul class="menu-list">
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi O</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">8K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Susu (Cangkir)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh Susu (Cangkir)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Susu (Gelas)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">12K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh Susu (Gelas)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">12K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Susu Es</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">13K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Susu Hangat</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Beng Beng</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">13K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Mix</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Capucino (Panas/Dingin)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">13K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Beng Beng (Panas/Dingin)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">13K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh O</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">7K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh Obeng</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">8K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Hitam</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">8K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Kopi Susu</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh Manis</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">5K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Teh Tarik</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="hero-bg.jpg">
+                                <span class="item-name">Jeruk Peras</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom Makanan -->
+                    <div class="menu-category">
+                        <h3 class="category-title">MAKANAN</h3>
+                        <ul class="menu-list">
+                            <li data-image="menu-bg.jpg">
+                                <span class="item-name">Nasi Goreng</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">12K</span></span>
+                            </li>
+                            <li data-image="menu-bg.jpg">
+                                <span class="item-name">Mie Rebus</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="menu-bg.jpg">
+                                <span class="item-name">Mie Goreng</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">10K</span></span>
+                            </li>
+                            <li data-image="menu-bg.jpg">
+                                <span class="item-name">Roti Bakar</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">8K</span></span>
+                            </li>
+                            <li data-image="menu-bg.jpg">
+                                <span class="item-name">Pisang Goreng</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price"><span class="price">2K</span></span>
+                            </li>
+                        </ul>
+
+                        <!-- Space for maybe an image? -->
+                        <div class="menu-decoration">
+                            <img src="menu-bg.jpg" alt="Menu Decoration"
+                                style="width: 100%; margin-top: 2rem; border: 2px solid var(--color-text); filter: grayscale(100%);">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Hover Reveal Image Container -->
+        <div class="menu-reveal-img"></div>
+
+        <!-- Divider: Menu → Story -->
+        <div class="section-divider" style="background: #1a1410;">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path fill="#F0E6D3" d="M0,0 C480,80 960,0 1440,60 L1440,80 L0,80 Z"></path>
+            </svg>
+        </div>
+
+        <!-- Story Section -->
+        <section id="story" class="section story-section">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-image-wrapper">
+                        <img src="story-img.jpg" alt="Suasana Warung Pak Tani" class="story-img">
+                        <div class="story-frame"></div>
+                    </div>
+                    <div class="story-content">
+                        <h2>DARI ZAMAN BAPAK</h2>
+                        <p>Warung ini bukan sekadar tempat ngopi. Ini adalah saksi bisu tawa, diskusi, dan persahabatan
+                            warga sejak 1978.</p>
+                        <p>Dulu, Pak Tani menyeduh kopi ini untuk para petani yang lelah garap sawah. Sekarang, kami
+                            menyeduhnya untuk siapa saja yang butuh istirahat dari riuhnya dunia.</p>
+                        <p><strong>Rasa yang sama, kehangatan yang tak berubah.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider: Story → Timeline -->
+        <div class="section-divider" style="background: #F0E6D3;">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path fill="#0a0a0a" d="M0,60 C360,0 1080,80 1440,20 L1440,80 L0,80 Z"></path>
+            </svg>
+        </div>
+
+        <!-- Timeline / Journey Section -->
+        <section id="timeline" class="section timeline-section">
+            <div class="container">
+                <h2>PERJALANAN KAMI</h2>
+                <div class="timeline">
+
+                    <!-- Era 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>AWAL MULA</h3>
+                            <p>Di sinilah semua bermula. Kedai sederhana, menu terbatas, namun penuh dengan kehangatan
+                                obrolan warga.</p>
+                            <div class="gallery-wrapper">
+                                <button class="nav-btn prev">&#10094;</button>
+                                <div class="timeline-gallery">
+                                    <img src="img/story/era1/24d9eb2f-d062-44c5-8056-9da55cc851f4.jpeg" alt="Era 1 - 1">
+                                    <img src="img/story/era1/64ec5246-2699-4103-bbb2-8afd70e3883e.jpeg" alt="Era 1 - 2">
+                                    <img src="img/story/era1/e45a3c34-8fe4-4d45-84ad-6bf2ee8e6549.jpeg" alt="Era 1 - 3">
+                                </div>
+                                <button class="nav-btn next">&#10095;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Era 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h3>LANGKAH BARU</h3>
+                            <p>Seiring waktu, kami berbenah. Menambah kenyamanan tanpa menghilangkan rasa yang sudah
+                                melegenda.</p>
+                            <div class="gallery-wrapper">
+                                <button class="nav-btn prev">&#10094;</button>
+                                <div class="timeline-gallery">
+                                    <img src="img/story/era2/012f7874-ae3d-4682-aa2f-539df745b956.jpeg" alt="Era 2 - 1">
+                                    <img src="img/story/era2/1f373c20-2eb8-4d2f-aedf-9fac173d3d2c.jpeg" alt="Era 2 - 2">
+                                    <img src="img/story/era2/83b63163-ac54-46bb-b111-e14bf90ad001.jpeg" alt="Era 2 - 3">
+                                </div>
+                                <button class="nav-btn next">&#10095;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Era 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>WAJAH SEKARANG</h3>
+                            <p>Warung Pak Tani hari ini. Tetap dengan jiwa yang sama, menyambut generasi baru penikmat
+                                kopi.</p>
+                            <div class="gallery-wrapper">
+                                <button class="nav-btn prev">&#10094;</button>
+                                <div class="timeline-gallery">
+                                    <img src="img/story/era3/b2992c38-0c63-47ff-804e-48340537bb31.jpeg" alt="Era 3 - 1">
+                                    <img src="img/story/era3/b470649b-b3d3-407d-a31f-cad68987bef9.jpeg" alt="Era 3 - 2">
+                                    <img src="img/story/era3/e7402f7d-a9ac-4428-92d8-6203e13d3b13.jpeg" alt="Era 3 - 3">
+                                </div>
+                                <button class="nav-btn next">&#10095;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider: Timeline → Lokasi -->
+        <div class="section-divider" style="background: #0a0a0a;">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path fill="#F0E6D3" d="M0,40 C480,0 960,80 1440,20 L1440,80 L0,80 Z"></path>
+            </svg>
+        </div>
+
+        <!-- Location Section -->
+        <section id="lokasi" class="section location-section">
+            <div class="container">
+                <h2>LOKASI KAMI</h2>
+
+                <!-- Map -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15958.852!2d104.6124045!3d-0.2102552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e276987c464eabb%3A0xbea8376c8c23072f!2sWarung%20Pak%20Tani%20-%20Kampung%20Kenanga!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid"
+                        style="border:0; width:100%; height:100%;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <!-- Link Google Maps -->
+                <a href="https://www.google.com/maps/place/Warung+Pak+Tani+-+Kampung+Kenanga/@-0.2081431,104.6004916,15z/data=!4m6!3m5!1s0x2e276987c464eabb:0xbea8376c8c23072f!8m2!3d-0.2102552!4d104.6124045"
+                    target="_blank" class="cta-button small-btn maps-btn">
+                    📍 Buka di App Google Maps
+                </a>
+
+                <!-- Info -->
+                <div class="location-info">
+                    <h3>Mampir Ngopi?</h3>
+                    <p>Mari duduk sejenak, nikmati kopi buatan Pak Tani.</p>
+
+                    <div class="hours-container">
+                        <h4>JAM OPERASIONAL</h4>
+                        <ul class="hours-list">
+                            <li>
+                                <span class="day-label">SETIAP HARI</span>
+                                <span class="time-label">07.00 - 23.00 WIB</span>
+                                <span class="note">(Last Order 22.00)</span>
+                            </li>
+                            <li class="highlight-day">
+                                <span class="day-label">KHUSUS KAMIS</span>
+                                <span class="time-label">07.00 - 17.30 WIB</span>
+                                <span class="note">(Last Order 16.30)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Divider: Lokasi → Footer -->
+    <div class="section-divider" style="background: #E8DCC8;">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+            <path fill="#0a0a0a" d="M0,20 C360,80 1080,0 1440,50 L1440,80 L0,80 Z"></path>
+        </svg>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="logo-placeholder.png" alt="Warung Pak Tani" class="footer-logo">
+                <p class="footer-tagline">Kopi Asli, Rasa Tradisi.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#home">Beranda</a>
+                <a href="#menu">Menu</a>
+                <a href="#story">Cerita Kami</a>
+                <a href="#lokasi">Lokasi</a>
+            </div>
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="WhatsApp">💬</a>
+                    <a href="#" aria-label="TikTok">🎵</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Warung Pak Tani. Sejak 1978. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        ▲
+    </button>
+
+    <!-- Lightbox/Modal for Images -->
+    <div id="imageModal" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <a class="lightbox-prev">&#10094;</a>
+        <img class="lightbox-content" id="lightboxImg">
+        <a class="lightbox-next">&#10095;</a>
+        <div id="caption"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
